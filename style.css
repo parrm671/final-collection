@@ -1,0 +1,142 @@
+body {
+  font-family:"Roboto Mono";
+  background-color: rgb(0, 0, 0);
+  margin: 0%;
+  min-height: 100vh;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    padding: 0%;
+    width: 100%;
+    justify-content:center;
+}
+
+#titlered {
+    color:white;
+    background-color: rgb(255, 0, 0);
+    position: sticky;
+    z-index: -10;
+    text-align: left;
+    align-items: left;
+}
+
+#titleblue {
+    color:white;
+    background-color: rgb(0, 0, 255);
+    position: sticky;
+    z-index: -10;
+    text-align: left;
+    align-items: left;
+}
+
+#titleyellow {
+    color:white;
+    background-color: rgb(255, 191, 0);
+    position: sticky;
+    z-index: -10;
+    text-align: left;
+    align-items: left;
+}
+
+#titlegrey {
+    color:white;
+    background-color: rgb(72, 73, 93);
+    position: sticky;
+    z-index: -10;
+    text-align: right;
+    align-items: right;
+}
+
+#titlewhite {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 0, 0);
+    position: sticky;
+    z-index: -10;
+    text-align: right;
+    align-items: right;
+}
+
+#links {
+    position: relative;
+}
+
+#bigspacer {
+    height: 200px;
+}
+
+#midspacer {
+    height: 180px;
+}
+
+#spacer {
+    height: 50px;
+}
+
+#back {
+    position: absolute;
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    bottom: 10px;
+    letter-spacing: 0px;
+    font-style: italic;
+}
+
+#oglink {
+    color:rgb(255, 255, 255);
+    font-weight:lighter;
+    font-style: italic;
+    font-size: 15px;
+    letter-spacing: 0px;
+    padding: 0px;
+}
+
+h1 {
+    font-size: 175px;
+    font-weight: lighter;
+    font-stretch:extra-condensed;
+    margin: 0px;
+    letter-spacing: -15px;
+    line-height: 80%;
+    width: fit-content;
+    height: min-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight:lighter;
+    font-family:"Roboto Mono";
+    letter-spacing: 10px;
+    margin: 0px;
+    width: fit-content;
+    display: inline;
+    transition: transform 0.5s ease;
+    z-index: 100;
+    
+}
+
+p {
+    color:rgb(255, 255, 255);
+    font-weight:lighter;
+    font-style: italic;
+    font-size: 15px;
+    z-index: 1000;
+
+}
+
+
+a:hover {
+    color:white;
+    font-style: italic;
+    text-shadow: 2px 2px rgb(255, 0, 0);
+}
+
